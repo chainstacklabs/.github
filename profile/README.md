@@ -35,5 +35,5 @@ We run fast, reliable nodes for **25+ blockchains**—so builders can focus on p
 ## See also
 | Name | Description |
 |---------|-------------|
-| [Developer Portal](https://docs.chainstack.com/?utm_source=github&utm_medium=referral&utm_campaign=org-profile) | AI-ready developer portal with interactive API references. It's also available as an [open-source repository](https://github.com/chainstack/dev-portal)—feel free to feed it to your agents or contribute.|
+| [Developer Portal](https://docs.chainstack.com/docs/platform-introduction?utm_source=github&utm_medium=referral&utm_campaign=org-profile) | AI-ready developer portal with interactive API references. It's also available as an [open-source repository](https://github.com/chainstack/dev-portal)—feel free to feed it to your agents or contribute.|
 | [Best RPC nodes for AI Agents](https://chainstack.com/agents/?utm_source=github&utm_medium=referral&utm_campaign=org-profile) | As AI practitioners, we make sure our nodes are always AI-ready. |
